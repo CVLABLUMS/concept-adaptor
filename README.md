@@ -1,9 +1,14 @@
-# Concept Adapter for Visual Hallucinations
+<h1 align="center">Mitigating Visual Hallucinations in Frozen Medical Vision-Language Models with Query-Relevant Concepts</h1>
 
-**Mitigating Visual Hallucinations in Frozen Medical Vision-Language Models with Query-Relevant Concepts**  
-Hasan Farooq, Murtaza Taj, Arif Mahmood · **WACV 2027**
+<h3 align="center">Hasan Farooq &nbsp;·&nbsp; Murtaza Taj &nbsp;·&nbsp; Arif Mahmood</h3>
 
-[Paper](https://openaccess.thecvf.com/content/WACV2027/html/Farooq_Mitigating_Visual_Hallucinations_in_Frozen_Medical_Vision-Language_Models_with_Query-Relevant_WACV_2027_paper.html) · [PDF](https://openaccess.thecvf.com/content/WACV2027/papers/Farooq_Mitigating_Visual_Hallucinations_in_Frozen_Medical_Vision-Language_Models_with_Query-Relevant_WACV_2027_paper.pdf) · [Supplement](https://openaccess.thecvf.com/content/WACV2027/supplemental/Farooq_Mitigating_Visual_Hallucinations_WACV_2027_supplemental.pdf) · [WACV Oral](https://wacv.thecvf.com/virtual/2027/oral/4904) · [Poster](https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/2340.png?t=1798067569.3820555) · [Video](https://youtu.be/ul2xIkCX8cM) · [Dataset](https://huggingface.co/datasets/hasan-farooq/conceptmed-vqa)
+<p align="center"><strong>WACV 2027 · Oral Presentation</strong></p>
+
+<p align="center">
+  <a href="https://openaccess.thecvf.com/content/WACV2027/html/Farooq_Mitigating_Visual_Hallucinations_in_Frozen_Medical_Vision-Language_Models_with_Query-Relevant_WACV_2027_paper.html">Paper</a> &nbsp;·&nbsp; <a href="https://openaccess.thecvf.com/content/WACV2027/papers/Farooq_Mitigating_Visual_Hallucinations_in_Frozen_Medical_Vision-Language_Models_with_Query-Relevant_WACV_2027_paper.pdf">PDF</a> &nbsp;·&nbsp; <a href="https://openaccess.thecvf.com/content/WACV2027/supplemental/Farooq_Mitigating_Visual_Hallucinations_WACV_2027_supplemental.pdf">Supplement</a> &nbsp;·&nbsp; <a href="https://wacv.thecvf.com/virtual/2027/oral/4904">WACV Oral</a> &nbsp;·&nbsp; <a href="https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/2340.png?t=1798067569.3820555">Poster</a> &nbsp;·&nbsp; <a href="https://youtu.be/ul2xIkCX8cM">Video</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/hasan-farooq/conceptmed-vqa">Dataset</a>
+</p>
+
+## Concept Adapter
 
 Concept Adapter helps reduce visual hallucinations in frozen medical vision-language models. It predicts which concepts matter for a question, localizes them where possible, and uses the same concept representations to guide the answer.
 
