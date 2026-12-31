@@ -5,7 +5,13 @@
 <p align="center"><strong>WACV 2027 · Oral Presentation</strong></p>
 
 <p align="center">
-  <a href="https://openaccess.thecvf.com/content/WACV2027/html/Farooq_Mitigating_Visual_Hallucinations_in_Frozen_Medical_Vision-Language_Models_with_Query-Relevant_WACV_2027_paper.html">Paper</a> &nbsp;·&nbsp; <a href="https://openaccess.thecvf.com/content/WACV2027/papers/Farooq_Mitigating_Visual_Hallucinations_in_Frozen_Medical_Vision-Language_Models_with_Query-Relevant_WACV_2027_paper.pdf">PDF</a> &nbsp;·&nbsp; <a href="https://openaccess.thecvf.com/content/WACV2027/supplemental/Farooq_Mitigating_Visual_Hallucinations_WACV_2027_supplemental.pdf">Supplement</a> &nbsp;·&nbsp; <a href="https://wacv.thecvf.com/virtual/2027/oral/4904">WACV Oral</a> &nbsp;·&nbsp; <a href="https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/2340.png?t=1798067569.3820555">Poster</a> &nbsp;·&nbsp; <a href="https://youtu.be/ul2xIkCX8cM">Video</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/hasan-farooq/conceptmed-vqa">Dataset</a>
+  <a href="https://openaccess.thecvf.com/content/WACV2027/html/Farooq_Mitigating_Visual_Hallucinations_in_Frozen_Medical_Vision-Language_Models_with_Query-Relevant_WACV_2027_paper.html">Paper</a> &nbsp;·&nbsp;
+  <a href="https://openaccess.thecvf.com/content/WACV2027/papers/Farooq_Mitigating_Visual_Hallucinations_in_Frozen_Medical_Vision-Language_Models_with_Query-Relevant_WACV_2027_paper.pdf">PDF</a> &nbsp;·&nbsp;
+  <a href="https://openaccess.thecvf.com/content/WACV2027/supplemental/Farooq_Mitigating_Visual_Hallucinations_WACV_2027_supplemental.pdf">Supplement</a> &nbsp;·&nbsp;
+  <a href="https://wacv.thecvf.com/virtual/2027/oral/4904">WACV Oral</a> &nbsp;·&nbsp;
+  <a href="https://wacv.thecvf.com/media/PosterPDFs/WACV%202027/2340.png?t=1798067569.3820555">Poster</a> &nbsp;·&nbsp;
+  <a href="https://youtu.be/ul2xIkCX8cM">Video</a> &nbsp;·&nbsp;
+  <a href="https://huggingface.co/datasets/hasan-farooq/conceptmed-vqa">Dataset</a>
 </p>
 
 ## Concept Adapter
